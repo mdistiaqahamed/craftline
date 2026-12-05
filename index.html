@@ -1965,6 +1965,20 @@ footer .dev strong{color:var(--leaf);font-weight:600}
       .js .proj{opacity:1;transform:none;transition:none}
       .shot svg,.shot img{transition:none}
     }
+    .team{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:44px 28px}
+    .team li{width:calc((100% - 84px)/4);text-align:center}
+    .face{display:grid;place-items:center;width:100%;max-width:250px;margin:0 auto;aspect-ratio:4/5;overflow:hidden;border-radius:200px 200px 4px 4px;background:linear-gradient(160deg,#e9f1e2,#cfe0cc);transition:transform .35s}
+    .face img{width:100%;height:100%;object-fit:cover}
+    .face span{font:400 clamp(34px,4vw,58px) var(--serif);color:var(--deep)}
+    .team li:hover .face{transform:translateY(-6px)}
+    .team h3{margin-top:16px;font-size:21px}
+    .team p{margin:4px auto 0;font-size:15px;line-height:1.5;color:#5d675b}
+    .js .team li{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+    .js .team li.in{opacity:1;transform:none}
+    @media(max-width:900px){.team li{width:calc((100% - 28px)/2)}}
+    @media(max-width:560px){.team{gap:32px 14px}.team li{width:calc((100% - 14px)/2)}.team h3{font-size:17px}.team p{font-size:13.5px}}
+    @media(min-width:821px) and (max-width:1200px){header{gap:18px}nav{gap:16px}}
+    @media(prefers-reduced-motion:reduce){.js .team li{opacity:1;transform:none;transition:none}.face{transition:none}}
   </style>
 </head>
 
@@ -1987,6 +2001,7 @@ footer .dev strong{color:var(--leaf);font-weight:600}
       <a href="#portfolio" data-bn="পোর্টফোলিও">Portfolio</a>
       <a href="#studio" data-bn="রং বেছে দেখুন">Try colours</a>
       <a href="#process" data-bn="কাজের ধাপ">Process</a>
+      <a href="#team" data-bn="আমাদের টিম">Our team</a>
       <a href="#contact" data-bn="যোগাযোগ">Contact</a>
     </nav>
     <div class="lang" role="group" aria-label="Language / ভাষা"><button type="button" data-lang="en" lang="en"
@@ -2412,6 +2427,57 @@ footer .dev strong{color:var(--leaf);font-weight:600}
       </div>
     </section>
 
+    <section id="team">
+      <div class="head">
+        <h2 data-bn="নেতৃত্ব ও আমাদের টিম">Leadership &amp; our team</h2>
+        <p data-bn="কাজের পেছনের মানুষগুলো।">The people behind the work.</p>
+      </div>
+      <ul class="team">
+        <li>
+          <!-- ছবি বসাতে: নিচের span-এর জায়গায় <img src="team/ছবির-নাম.jpg" alt="Md. Hiron Sarker"> দিন -->
+          <div class="face"><span aria-hidden="true">HS</span></div>
+          <h3 data-bn="মো. হিরন সরকার">Md. Hiron Sarker</h3>
+          <p data-bn="সিইও · বিএসসি ইন সিভিল ইঞ্জিনিয়ারিং">CEO · BSc in Civil Engineering</p>
+        </li>
+        <li>
+          <!-- ছবি বসাতে: নিচের span-এর জায়গায় <img src="team/ছবির-নাম.jpg" alt="Kazi Shehab Uddin"> দিন -->
+          <div class="face"><span aria-hidden="true">KS</span></div>
+          <h3 data-bn="কাজী শিহাব উদ্দিন">Kazi Shehab Uddin</h3>
+          <p data-bn="সিওও ও ক্রিয়েটিভ হেড">COO &amp; Creative Head</p>
+        </li>
+        <li>
+          <!-- ছবি বসাতে: নিচের span-এর জায়গায় <img src="team/ছবির-নাম.jpg" alt="Md. Hanjala Rahman"> দিন -->
+          <div class="face"><span aria-hidden="true">HR</span></div>
+          <h3 data-bn="মো. হানজালা রহমান">Md. Hanjala Rahman</h3>
+          <p data-bn="প্রজেক্ট ম্যানেজমেন্ট প্রধান">Head of Project Management</p>
+        </li>
+        <li>
+          <!-- ছবি বসাতে: নিচের span-এর জায়গায় <img src="team/ছবির-নাম.jpg" alt="Shariar Islam Shuvo"> দিন -->
+          <div class="face"><span aria-hidden="true">SS</span></div>
+          <h3 data-bn="শাহরিয়ার ইসলাম শুভ">Shariar Islam Shuvo</h3>
+          <p data-bn="প্রজেক্ট ম্যানেজার">Project Manager</p>
+        </li>
+        <li>
+          <!-- ছবি বসাতে: নিচের span-এর জায়গায় <img src="team/ছবির-নাম.jpg" alt="Md. Shakil Sarker"> দিন -->
+          <div class="face"><span aria-hidden="true">SS</span></div>
+          <h3 data-bn="মো. শাকিল সরকার">Md. Shakil Sarker</h3>
+          <p data-bn="ম্যানেজার ও অ্যাডমিন">Manager &amp; Admin</p>
+        </li>
+        <li>
+          <!-- ছবি বসাতে: নিচের span-এর জায়গায় <img src="team/ছবির-নাম.jpg" alt="Arch. Amir Hossain Rana"> দিন -->
+          <div class="face"><span aria-hidden="true">AR</span></div>
+          <h3 data-bn="স্থপতি আমির হোসেন রানা">Arch. Amir Hossain Rana</h3>
+          <p data-bn="আর্কিটেক্ট">Architect</p>
+        </li>
+        <li>
+          <!-- ছবি বসাতে: নিচের span-এর জায়গায় <img src="team/ছবির-নাম.jpg" alt="Md. Mahbub Hossain"> দিন -->
+          <div class="face"><span aria-hidden="true">MH</span></div>
+          <h3 data-bn="মো. মাহবুব হোসেন">Md. Mahbub Hossain</h3>
+          <p data-bn="সাইট ইঞ্জিনিয়ার">Site Engineer</p>
+        </li>
+      </ul>
+    </section>
+
     <section class="contact" id="contact">
       <div>
         <h2 data-bn="আপনার ঘরের কথা বলুন">Tell us about your space</h2>
@@ -2521,7 +2587,7 @@ footer .dev strong{color:var(--leaf);font-weight:600}
     if ('IntersectionObserver' in window) {
       document.documentElement.classList.add('js');
       const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) } }), { threshold: .15 });
-      $$('.houses,.steps,.proj').forEach(e => io.observe(e));
+      $$('.houses,.steps,.proj,.team li').forEach(e => io.observe(e));
       const a = new IntersectionObserver(es => { if (es[0].isIntersecting) { $('.slats').classList.add('in'); a.disconnect() } }, { threshold: .2 }); a.observe($('.about'))
     }
     const tabs = $$('[role=tab]'); let sweep;
